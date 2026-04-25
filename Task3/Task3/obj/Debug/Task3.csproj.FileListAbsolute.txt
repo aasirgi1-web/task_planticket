@@ -1,0 +1,7 @@
+D:\Programing\Task3\Task3\obj\Debug\Task3.csproj.AssemblyReference.cache
+D:\Programing\Task3\Task3\obj\Debug\Task3.csproj.CoreCompileInputs.cache
+D:\Programing\Task3\Task3\bin\Debug\Task3.exe.config
+D:\Programing\Task3\Task3\bin\Debug\Task3.exe
+D:\Programing\Task3\Task3\bin\Debug\Task3.pdb
+D:\Programing\Task3\Task3\obj\Debug\Task3.exe
+D:\Programing\Task3\Task3\obj\Debug\Task3.pdb
